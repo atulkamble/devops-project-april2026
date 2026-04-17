@@ -1,0 +1,14 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+*.md
+tests
+.github
+terraform
+k8s
+monitoring
+scripts
+docker-compose.yml
+LICENSE
